@@ -1,7 +1,7 @@
 ## Project Summary
 Coming soon...
 
-## About Us
+## The Team
 |<pfp>|<pfp>|<pfp>|<pfp>|<pfp>|
 |:--:|:--:|:--:|:--:|:--:|
 |Brandon|Daniel|Joy|Julien|Sally|
