@@ -1,6 +1,5 @@
 ## rinC++
-<img src="https://github.com/user-attachments/assets/d59e050b-f94b-4ab8-9137-026ba757de79" width="200"/>
-
+<img src="https://github.com/user-attachments/assets/fd50874a-b89a-4115-a2b4-967c7bc8c69d" width="200"/>
 
 ## Project Summary
 Coming soon...
