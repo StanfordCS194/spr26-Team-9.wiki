@@ -19,7 +19,7 @@ Slack was the main source of communication for our team. You can find the chat h
 **Stanford Emails**
 * Brandon Kim: 
 * Daniel Shen: dsshen@stanford.edu
-* Joy Bang:
+* Joy Bang: sjoybang@stanford.edu
 * Julien Darve: jdarve@stanford.edu
 * Sally Lee: sunminl@stanford.edu
 
