@@ -17,6 +17,7 @@ Photo | Name | Expertise | Gaps to Fill
 
 ## Team Communication
 Slack was the main source of communication for our team. You can find the chat here: [Slack](https://join.slack.com/share/enQtMTA4Njg0MDIyOTUwNDQtYWM2NTE1ZDNiNjg2NjhlYjgwMTgzYTU2ZWJhZTJhOWIzYmZhOWFkOWJkMmVkYjNiNmQ3OWZjMmNiN2RmODk2OA)
+
 **Stanford Emails**
 * Brandon Kim: 
 * Daniel Shen:
