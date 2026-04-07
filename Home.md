@@ -8,7 +8,7 @@ Coming soon...
 Photo | Name | Expertise | Gaps to Fill 
 --- | --- | --- | --- 
 ~ | Brandon | ~ | ~ 
-<img width="80" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems | UI/UX, attention to detail
+<img width="80" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems, Planning and Organization | UI/UX, Security and Safety
 ~ | Joy | ~ | ~ 
 ~ | Julien | ~ | ~ 
 <img src="https://github.com/user-attachments/assets/b416cf57-3cc8-46b1-946b-33f192525a04" width="80"/> | Sally | Backend, C/ARM, OS | Frontend, ML/AI
