@@ -13,7 +13,7 @@ Photo| Name | Expertise | Gaps to Fill
 ~ | Daniel | ~ | ~ 
 ~ | Joy | ~ | ~ 
 ~ | Julien | ~ | ~ 
-~ | Sally | ~ | ~ 
+~ | Sally | Backend, C/ARM, OS |  Frontend, ML/AI  
 
 ## Link to the Wiki Homepage
 [home](https://github.com/StanfordCS194/spr26-Team-9/wiki) 
