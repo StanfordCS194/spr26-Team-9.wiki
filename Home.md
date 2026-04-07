@@ -10,7 +10,7 @@ Photo | Name | Expertise | Gaps to Fill
 ~ | Brandon | ~ | ~ 
 <img width="80" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems, Planning and Organization | UI/UX, Security and Safety
 ~ | Joy | ~ | ~ 
-~ | Julien | ~ | ~ 
+ | Julien | ML / Algorithms | Frontend, HTML / JS
 <img src="https://github.com/user-attachments/assets/b416cf57-3cc8-46b1-946b-33f192525a04" width="80"/> | Sally | Backend, C/ARM, OS | Frontend, ML/AI
 
 ## Team Communication
@@ -20,7 +20,7 @@ Slack was the main source of communication for our team. You can find the chat h
 * Brandon Kim: 
 * Daniel Shen: dsshen@stanford.edu
 * Joy Bang:
-* Julien Darve:
+* Julien Darve: jdarve@stanford.edu
 * Sally Lee: sunminl@stanford.edu
 
 ## Link to the Wiki Homepage
