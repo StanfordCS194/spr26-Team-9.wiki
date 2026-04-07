@@ -7,13 +7,13 @@ Coming soon...
 |Brandon|Daniel|Joy|Julien|Sally|
 
 ## Team Member Matrix
-Member | Skills | Personal Traits | Desired Growth | Weaknesses
+Photo| Name | Expertise | Gaps to Fill 
 --- | --- | --- | --- | ---
-Brandon | ~ | ~ | ~ | ~
-Daniel | ~ | ~ | ~ | ~
-Joy | ~ | ~ | ~ | ~
-Julien | ~ | ~ | ~ | ~
-Sally | ~ | ~ | ~ | ~
+~ | Brandon | ~ | ~ 
+~ | Daniel | ~ | ~ 
+~ | Joy | ~ | ~ 
+~ | Julien | ~ | ~ 
+~ | Sally | ~ | ~ 
 
 ## Link to the Wiki Homepage
 [home](https://github.com/StanfordCS194/spr26-Team-9/wiki) 
