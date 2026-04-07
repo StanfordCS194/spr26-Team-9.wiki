@@ -4,16 +4,11 @@
 ## Project Summary
 Coming soon...
 
-## Meet Our Team
-|<pfp>|<pfp>|<pfp>|<pfp>|<pfp>|
-|:--:|:--:|:--:|:--:|:--:|
-|Brandon|Daniel|Joy|Julien|Sally|
-
 ## Team Member Matrix
 Photo | Name | Expertise | Gaps to Fill 
 --- | --- | --- | --- 
 ~ | Brandon | ~ | ~ 
-~ | Daniel | ~ | ~ 
+<img width="408" height="569" alt="194" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems | UI/UX, attention to detail
 ~ | Joy | ~ | ~ 
 ~ | Julien | ~ | ~ 
 <img src="https://github.com/user-attachments/assets/b416cf57-3cc8-46b1-946b-33f192525a04" width="80"/> | Sally | Backend, C/ARM, OS | Frontend, ML/AI
@@ -23,7 +18,7 @@ Slack was the main source of communication for our team. You can find the chat h
 
 **Stanford Emails**
 * Brandon Kim: 
-* Daniel Shen:
+* Daniel Shen: dsshen@stanford.edu
 * Joy Bang:
 * Julien Darve:
 * Sally Lee: sunminl@stanford.edu
