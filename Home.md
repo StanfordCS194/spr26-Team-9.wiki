@@ -1,5 +1,5 @@
 ## rinC++
-<img width="1024" height="1024" alt="Electric blue coding logo design" src="https://github.com/user-attachments/assets/d59e050b-f94b-4ab8-9137-026ba757de79" />
+<img src="https://github.com/user-attachments/assets/d59e050b-f94b-4ab8-9137-026ba757de79" width="200"/>
 
 
 ## Project Summary
