@@ -8,7 +8,7 @@ Coming soon...
 
 ## Team Member Matrix
 Photo| Name | Expertise | Gaps to Fill 
---- | --- | --- | --- | ---
+--- | --- | --- | --- 
 ~ | Brandon | ~ | ~ 
 ~ | Daniel | ~ | ~ 
 ~ | Joy | ~ | ~ 
