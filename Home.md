@@ -17,7 +17,7 @@ Photo | Name | Expertise | Gaps to Fill
 Slack was the main source of communication for our team. You can find the chat here: [Slack](https://join.slack.com/share/enQtMTA4Njg0MDIyOTUwNDQtYWM2NTE1ZDNiNjg2NjhlYjgwMTgzYTU2ZWJhZTJhOWIzYmZhOWFkOWJkMmVkYjNiNmQ3OWZjMmNiN2RmODk2OA)
 
 **Stanford Emails**
-* Brandon Kim: 
+* Brandon Kim: bkim7@stanford.edu
 * Daniel Shen: dsshen@stanford.edu
 * Joy Bang: sjoybang@stanford.edu
 * Julien Darve: jdarve@stanford.edu
