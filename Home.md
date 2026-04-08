@@ -7,7 +7,7 @@ Coming soon...
 ## Team Member Matrix
 Photo | Name | Expertise | Gaps to Fill 
 --- | --- | --- | --- 
-~ | Brandon | ~ | ~ 
+~ | Brandon | Algorithms, AI/ML, Database structure and implementation | Distributed Systems, 
 <img width="80" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems, Planning and Organization | UI/UX, Security and Safety
 ~ | Joy | Algorithms, AI/ML, Data Analysis | Frontend, UI/UX, Distributed Systems 
 <img width="80" height="106.5" alt="image" src="https://github.com/user-attachments/assets/b9899ee8-6204-450f-a856-7cb5cb7a6d47" /> | Julien | ML / Algorithms | Frontend, HTML / JS
