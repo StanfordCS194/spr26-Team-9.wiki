@@ -10,7 +10,7 @@ Photo | Name | Expertise | Gaps to Fill
 <img width="80" src="https://github.com/user-attachments/assets/925d9f37-3a11-4595-a552-476463b7f684" />  | Brandon | Algorithms, AI/ML, Backend | Distributed Systems, 
 <img width="80" src="https://github.com/user-attachments/assets/eff9a9e0-947d-4ce5-9b5b-93a7fa553b13" /> | Daniel | Backend, ML/AI, Distributed Systems, Planning and Organization | UI/UX, Security and Safety,
 
- | Joy | Algorithms, AI/ML, Data Analysis | Frontend, UI/UX, Distributed Systems 
+~ | Joy | Algorithms, AI/ML, Data Analysis | Frontend, UI/UX, Distributed Systems 
 <img width="80" height="106.5" alt="image" src="https://github.com/user-attachments/assets/b9899ee8-6204-450f-a856-7cb5cb7a6d47" /> | Julien | ML / Algorithms | Frontend, HTML / JS
 <img src="https://github.com/user-attachments/assets/b416cf57-3cc8-46b1-946b-33f192525a04" width="80"/> | Sally | Backend, C/ARM, OS | Frontend, ML/AI
 
