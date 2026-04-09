@@ -1,0 +1,1 @@
+Hi there! This page was created by Daniel as a part of the Getting Started Assignment
