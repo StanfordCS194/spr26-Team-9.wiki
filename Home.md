@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/fd50874a-b89a-4115-a2b4-967c7bc8c69d" width="200"/>
 
 ## Project Summary
-Coming soon...
+Platform that allows users to trace news articles based on date published. Users can explore a timeline of how a story changes over time as it passes through different news providers including LLMs.
 
 ## Team Member Matrix
 Photo | Name | Expertise | Gaps to Fill 
