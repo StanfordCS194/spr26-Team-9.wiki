@@ -26,4 +26,7 @@ Slack was the main source of communication for our team. You can find the chat h
 * Sally Lee: sunminl@stanford.edu
 
 ## Link to the Wiki Homepage
-[home](https://github.com/StanfordCS194/spr26-Team-9/wiki) 
+[home](https://github.com/StanfordCS194/spr26-Team-9/wiki)
+
+## PRD 
+[PRD](https://docs.google.com/document/d/1Hc0bh36kjwiyS0kVrUc1Sep3Eyj-LNgcpN5O-bF0jHU/edit?tab=t.0#heading=h.mzf2knh2cjc1)` 
