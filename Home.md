@@ -32,3 +32,4 @@ Slack was the main source of communication for our team. You can find the chat h
 [PRD](https://docs.google.com/document/d/1Hc0bh36kjwiyS0kVrUc1Sep3Eyj-LNgcpN5O-bF0jHU/edit?tab=t.0#heading=h.mzf2knh2cjc1)
 
 ## Customer Discovery
+[Customer Discovery](https://docs.google.com/document/d/1Aq3RHu-9vG5arszPazo721Lljf1PlsiKhsTfboTi6vo/edit?usp=sharing)
