@@ -33,3 +33,6 @@ Slack was the main source of communication for our team. You can find the chat h
 
 ## Customer Discovery
 [Customer Discovery](https://docs.google.com/document/d/1Aq3RHu-9vG5arszPazo721Lljf1PlsiKhsTfboTi6vo/edit?usp=sharing)
+
+## Measure for Success
+[Measure for Success](https://docs.google.com/document/d/1zDDp1zRp2tP3N2TW-tXL3yhUJQDX6APE8T2hHIAK8Sw/edit?usp=sharing)
