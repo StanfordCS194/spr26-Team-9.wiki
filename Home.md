@@ -38,4 +38,4 @@ Slack was the main source of communication for our team. You can find the chat h
 [Measure for Success](https://docs.google.com/document/d/1zDDp1zRp2tP3N2TW-tXL3yhUJQDX6APE8T2hHIAK8Sw/edit?usp=sharing)
 
 ## User Flow/Test Plan
-[User Flow/Test Plan](https://docs.google.com/document/d/1dBU41d6j8O50N1m1Wbs9w1_pjZUmIH4aE2DDSOwTa_w/edit?usp=sharing)
+[User Flow/Test Plan](https://docs.google.com/document/d/1f29o_o6wz0nDH4CQ6OtcJWsNtOvF8Q48mv_rOYq5QzM/edit?usp=sharing)
