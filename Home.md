@@ -42,3 +42,6 @@ Slack was the main source of communication for our team. You can find the chat h
 
 ## Demo Video
 [Demo](https://www.youtube.com/watch?v=40rSkIO55w4)
+
+## Measured KPIs
+[Meausred KPIs](https://docs.google.com/document/d/1SnAu1fbMKJ130QH1FZ3FgXuoOQWM2bcJE5Re6gQiprE/edit?tab=t.0)
